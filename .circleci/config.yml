@@ -1,0 +1,18 @@
+version: 2.1
+
+jobs:
+  placeholder:
+    docker:
+      - image: cimg/base:stable
+    steps:
+      - checkout
+      - run:
+          name: Placeholder (pas encore de projet a construire)
+          command: |
+            echo "Pipeline CircleCI OK - SEG2505 labo 10"
+            ls -la
+
+workflows:
+  build-and-test:
+    jobs:
+      - placeholder
